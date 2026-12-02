@@ -1,0 +1,18 @@
+{
+  "name": "lightning",
+  "version": "1.0.0",
+  "title": "مكتبة lightning للغة APL",
+  "description": "هيكلة تدريب PyTorch. كلمات عربية للغة APL تلف حزمة lightning.",
+  "entry": "lightning_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "lightning"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "lightning"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-lightning"
+}
